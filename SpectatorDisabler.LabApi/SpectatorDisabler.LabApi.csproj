@@ -36,6 +36,7 @@
 
     <ItemGroup>
         <PackageReference Include="Northwood.LabAPI" Version="1.1.7"/>
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
 </Project>
